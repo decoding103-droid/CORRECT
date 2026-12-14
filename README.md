@@ -3,7 +3,8 @@
 
 CORRECT is an AI-powered grammar correction web application built using Python and Gradio.
 
-<img width="1600" height="859" alt="WhatsApp Image 2026-12-14 at 8 55 03 PM" src="https://github.com/user-attachments/assets/a92c2ec1-f26a-4989-83db-5a753a9c3fa2" />
+<img width="1565" height="686" alt="WhatsApp Image 2026-12-14 at 8 59 26 PM" src="https://github.com/user-attachments/assets/f5f3f453-ed1f-4009-abe9-14f7b42ff9bf" />
+
 
 
 It helps users improve their writing by correcting spelling mistakes, grammar errors, and common informal shortcuts.
