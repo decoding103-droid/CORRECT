@@ -1,0 +1,8 @@
+Python Librarires required:
+
+torch
+transformers
+sentencepiece
+protobuf
+pyspellchecker
+gradio
